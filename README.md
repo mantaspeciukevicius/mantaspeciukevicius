@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mantas Peciukevičius
 
-<!--
-**mantaspeciukevicius/mantaspeciukevicius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and self-host tools for marketplace monitoring and Telegram automation. My marketplace tracker scans for new listings and sends alerts when they match my criteria. My Telegram tools automate backups and message forwarding and make archived files searchable.
 
-Here are some ideas to get you started:
+I deploy these tools with Docker on low-power Ubuntu servers I build and maintain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[mantasdev.com ↗](https://mantasdev.com/)
+
+## Projects
+
+| Project | What it does |
+| --- | --- |
+| [Marketplace Tracker](https://github.com/mantaspeciukevicius/V1nted-minipc-watcher) | Monitors new marketplace listings and sends alerts for matches. |
+| [Telegram Workflow Manager](https://github.com/mantaspeciukevicius/Telegram-Workflow-Manager) | Automates Telegram backups and message forwarding. |
+| [Telegram STL Search](https://github.com/mantaspeciukevicius/Better-Telegram-stl-search) | Finds STL files and 3D models in Telegram message archives. |
