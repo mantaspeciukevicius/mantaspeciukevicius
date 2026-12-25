@@ -10,6 +10,7 @@ I deploy these tools with Docker on low-power Ubuntu servers I build and maintai
 
 | Project | What it does |
 | --- | --- |
+| [Scaled MGRS Grid Maps](https://github.com/mantaspeciukevicius/scaled-mgrs-grid-maps) (2026) | Creates exact-scale printable maps of Lithuania with a 1 km MGRS grid. [Open the tool](https://maps.mantasdev.com/). |
 | [Marketplace Tracker](https://github.com/mantaspeciukevicius/V1nted-minipc-watcher) (2026) | Monitors new marketplace listings and sends alerts for matches. |
 | [Telegram Workflow Manager](https://github.com/mantaspeciukevicius/Telegram-Workflow-Manager) (2026) | Automates Telegram backups and message forwarding. |
 | [Telegram STL Search](https://github.com/mantaspeciukevicius/Better-Telegram-stl-search) (2026) | Finds STL files and 3D models in Telegram message archives. |
